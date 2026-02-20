@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Module Name="Local" CatalogNumber="5069-L3100ERMS2" Vendor="1" ProductType="14" ProductCode="231" Major="38" Minor="11" ParentModule="Local" ParentModPortId="1" Inhibited="false" MajorFault="true">
+  <EKey State="Disabled" />
+  <Ports>
+    <Port Id="1" Address="0" Type="5069" Upstream="false" SafetyNetwork="16#0000_4d3e_037b_6941">
+      <Bus Size="32" />
+    </Port>
+    <Port Id="3" Type="Ethernet" Upstream="false" SafetyNetwork="16#0000_4d3e_037b_6942">
+      <Bus />
+    </Port>
+    <Port Id="4" Type="Ethernet" Upstream="false" SafetyNetwork="16#0000_4d3e_037b_6943">
+      <Bus />
+    </Port>
+  </Ports>
+</Module>
